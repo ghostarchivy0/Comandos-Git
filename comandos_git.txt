@@ -1,0 +1,4 @@
+git init:pra iniciar o rastreio do repositório
+git add:adiciona os arquivos na área de rastreio
+git status:pra ver o status dos arquivos do repositório
+git commit -m"":salva as alterações do projeto com uma mensagem
