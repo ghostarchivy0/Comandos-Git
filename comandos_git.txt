@@ -2,3 +2,13 @@ git init:pra iniciar o rastreio do repositório
 git add:adiciona os arquivos na área de rastreio
 git status:pra ver o status dos arquivos do repositório
 git commit -m"":salva as alterações do projeto com uma mensagem
+git log:mostra o histórico de commits do repositório
+git config --global user.name:configura o nome de úsuario
+git config --global user.email:configura o email do úsuario
+git clone:Cria uma cópia local completa de um repositório Git remoto existente no seu computador
+git branch:visualiza quantas brach tem no repositório
+git branch nome-da-branch:usado para criar uma branch
+git checkout:usado para trocar do github pro repositório
+git pull:puxa as alteraçõesdo github pro repositório
+git push:enviar alterações pro github
+git merge:serve pra mesclar branchs
